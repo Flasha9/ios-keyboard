@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell-checker android:label="@string/spell_name" android:settingsActivity="com.example.ioskeyboard.SettingsActivity"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <subtype android:label="@string/spell_name" android:subtypeLocale="en" />
+    <subtype android:label="@string/spell_name" android:subtypeLocale="en_US" />
+    <subtype android:label="@string/spell_name" android:subtypeLocale="en_GB" />
+    <subtype android:label="@string/spell_name" android:subtypeLocale="es" />
+    <subtype android:label="@string/spell_name" android:subtypeLocale="fr" />
+    <subtype android:label="@string/spell_name" android:subtypeLocale="ar" />
+    <subtype android:label="@string/spell_name" android:subtypeLocale="ru" />
+</spell-checker>

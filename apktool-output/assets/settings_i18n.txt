@@ -1,0 +1,399 @@
+Layout|Disposition|Disposition|التخطيط|Раскладка
+Keyboard|Teclado|Clavier|لوحة المفاتيح|Клавиатура
+Themes|Temas|Thèmes|السمات|Темы
+Light Mode Theme|Tema del modo claro|Thème du mode clair|سمة الوضع الفاتح|Тема светлого режима
+Dark Mode Theme|Tema del modo oscuro|Thème du mode sombre|سمة الوضع الداكن|Тема тёмного режима
+Gestures|Gestos|Gestes|الإيماءات|Жесты
+Slide to Type|Deslizar para escribir|Glisser pour écrire|الكتابة بالسحب|Ввод свайпом
+Emojis|Emojis|Émojis|الإيموجي|Эмодзи
+Clipboard|Portapapeles|Presse-papiers|الحافظة|Буфер обмена
+Sounds & Haptic Feedback|Sonidos y vibración|Sons et vibrations|الأصوات والاهتزاز|Звуки и вибрация
+Dictation|Dictado|Dictée|الإملاء الصوتي|Диктовка
+Spelling & Typing|Ortografía y escritura|Orthographe et saisie|الإملاء والكتابة|Правописание и ввод
+Dictionary|Diccionario|Dictionnaire|القاموس|Словарь
+Other Settings|Otros ajustes|Autres réglages|إعدادات أخرى|Другие настройки
+About|Acerca de|À propos|حول|О приложении
+Used when the theme mode is Light, or Follow System / Sunrise-Sunset in the day.|Se usa cuando el modo es Claro, o con Seguir el sistema / Amanecer-Atardecer durante el día.|Utilisé en mode Clair, ou avec Suivre le système / Lever-Coucher du soleil en journée.|يُستخدم عندما يكون الوضع فاتحًا، أو عند اتباع النظام / الشروق والغروب نهارًا.|Используется в светлом режиме, а также при «Как в системе» / «Восход и закат» днём.
+Used when the theme mode is Dark, or Follow System / Sunrise-Sunset at night.|Se usa cuando el modo es Oscuro, o con Seguir el sistema / Amanecer-Atardecer por la noche.|Utilisé en mode Sombre, ou avec Suivre le système / Lever-Coucher du soleil la nuit.|يُستخدم عندما يكون الوضع داكنًا، أو عند اتباع النظام / الشروق والغروب ليلًا.|Используется в тёмном режиме, а также при «Как в системе» / «Восход и закат» ночью.
+Swipe across letters to type a word|Desliza por las letras para escribir una palabra|Glissez sur les lettres pour écrire un mot|اسحب فوق الحروف لكتابة كلمة|Проведите по буквам, чтобы набрать слово
+Hold to Delete|Mantener para borrar|Maintenir pour effacer|اضغط مطولًا للحذف|Удаление удержанием
+Touch and hold the emoji key for keyboard settings and one-handed mode. Touch and hold the space bar to switch keyboards.|Mantén pulsada la tecla de emojis para los ajustes del teclado y el modo a una mano. Mantén pulsada la barra espaciadora para cambiar de teclado.|Maintenez la touche émoji pour les réglages du clavier et le mode une main. Maintenez la barre d’espace pour changer de clavier.|اضغط مطولًا على مفتاح الإيموجي لإعدادات لوحة المفاتيح ووضع اليد الواحدة. اضغط مطولًا على مفتاح المسافة لتبديل لوحات المفاتيح.|Удерживайте клавишу эмодзи для настроек клавиатуры и режима одной руки. Удерживайте пробел, чтобы сменить клавиатуру.
+Words you add here are never auto-corrected, show up as suggestions while you type, and are accepted by the Styles Keyboard spell checker.|Las palabras que añadas aquí nunca se autocorrigen, aparecen como sugerencias al escribir y las acepta el corrector ortográfico de Styles Keyboard.|Les mots ajoutés ici ne sont jamais corrigés, apparaissent en suggestions pendant la saisie et sont acceptés par le correcteur orthographique de Styles Keyboard.|الكلمات التي تضيفها هنا لا تُصحَّح تلقائيًا، وتظهر كاقتراحات أثناء الكتابة، ويقبلها المدقق الإملائي في Styles Keyboard.|Добавленные слова не исправляются автоматически, появляются в подсказках и принимаются проверкой орфографии Styles Keyboard.
+No words yet|Aún no hay palabras|Aucun mot pour l’instant|لا توجد كلمات بعد|Слов пока нет
+Add a name, slang or any word you don't want changed.|Añade un nombre, jerga o cualquier palabra que no quieras que se cambie.|Ajoutez un nom, de l’argot ou tout mot que vous ne voulez pas voir modifié.|أضف اسمًا أو كلمة عامية أو أي كلمة لا تريد تغييرها.|Добавьте имя, сленг или любое слово, которое не нужно менять.
+Your words|Tus palabras|Vos mots|كلماتك|Ваши слова
+Tap to remove|Toca para quitar|Touchez pour supprimer|اضغط للإزالة|Нажмите, чтобы удалить
+App settings|Ajustes de la app|Réglages de l’app|إعدادات التطبيق|Настройки приложения
+Settings theme|Tema de los ajustes|Thème des réglages|سمة الإعدادات|Тема настроек
+Settings language|Idioma de los ajustes|Langue des réglages|لغة الإعدادات|Язык настроек
+System default|Predeterminado del sistema|Par défaut du système|الافتراضي للنظام|Как в системе
+Light|Claro|Clair|فاتح|Светлая
+Dark|Oscuro|Sombre|داكن|Тёмная
+The settings follow your phone's light or dark mode unless you pick one here.|Los ajustes siguen el modo claro u oscuro del teléfono, salvo que elijas uno aquí.|Les réglages suivent le mode clair ou sombre du téléphone, sauf si vous en choisissez un ici.|تتبع الإعدادات الوضع الفاتح أو الداكن للهاتف ما لم تختر وضعًا هنا.|Настройки следуют светлой или тёмной теме телефона, пока вы не выберете другую здесь.
+Keyboard Settings|Ajustes de teclado|Réglages du clavier|إعدادات لوحة المفاتيح|Настройки клавиатур
+Enable or disable keyboards|Activar o desactivar teclados|Activer ou désactiver des claviers|تفعيل لوحات المفاتيح أو تعطيلها|Включение и отключение клавиатур
+Switch Keyboard|Cambiar de teclado|Changer de clavier|تبديل لوحة المفاتيح|Сменить клавиатуру
+App Information|Información de la app|Informations sur l’app|معلومات التطبيق|Сведения о приложении
+Version|Versión|Version|الإصدار|Версия
+Package name|Nombre del paquete|Nom du paquet|اسم الحزمة|Имя пакета
+Build version|Número de compilación|Numéro de build|رقم البناء|Номер сборки
+About Styles Keyboard|Acerca de Styles Keyboard|À propos de Styles Keyboard|حول Styles Keyboard|О Styles Keyboard
+An iOS 26 inspired keyboard with liquid glass keys, slide to type, emoji, one-handed mode and a 130,000 word dictionary.|Un teclado inspirado en iOS 26 con teclas de cristal líquido, escritura deslizando, emojis, modo a una mano y un diccionario de 130 000 palabras.|Un clavier inspiré d’iOS 26 avec des touches en verre liquide, saisie par glissement, émojis, mode une main et un dictionnaire de 130 000 mots.|لوحة مفاتيح مستوحاة من iOS 26 بمفاتيح من الزجاج السائل، وكتابة بالسحب، وإيموجي، ووضع اليد الواحدة، وقاموس من 130,000 كلمة.|Клавиатура в стиле iOS 26 с клавишами из жидкого стекла, вводом свайпом, эмодзи, режимом одной руки и словарём из 130 000 слов.
+Suggestions|Sugerencias|Suggestions|الاقتراحات|Подсказки
+Top bar|Barra superior|Barre supérieure|الشريط العلوي|Верхняя панель
+Show the suggestions and quick actions bar above the keyboard|Muestra la barra de sugerencias y acciones rápidas sobre el teclado|Affiche la barre de suggestions et d’actions rapides au-dessus du clavier|يعرض شريط الاقتراحات والإجراءات السريعة فوق لوحة المفاتيح|Показывает панель подсказок и быстрых действий над клавиатурой
+Autocorrect|Autocorrección|Correction auto|التصحيح التلقائي|Автоисправление
+Automatically replace misspelled words with the highlighted suggestion|Reemplaza automáticamente las palabras mal escritas con la sugerencia resaltada|Remplace automatiquement les mots mal orthographiés par la suggestion en surbrillance|يستبدل الكلمات المكتوبة خطأ تلقائيًا بالاقتراح المميز|Автоматически заменяет слова с ошибками на выделенную подсказку
+Suggestion animation|Animación de sugerencias|Animation des suggestions|حركة الاقتراحات|Анимация подсказок
+Animate the words in the top bar when they change|Anima las palabras de la barra superior cuando cambian|Anime les mots de la barre supérieure lorsqu’ils changent|تحريك الكلمات في الشريط العلوي عند تغيّرها|Анимирует слова на верхней панели при смене
+Animation style|Estilo de animación|Style d’animation|نمط الحركة|Стиль анимации
+Slide|Deslizar|Glisser|انزلاق|Скольжение
+Fade|Desvanecer|Fondu|تلاشٍ|Затухание
+Pop|Aparecer|Pop|ظهور|Всплытие
+Learn new words|Aprender palabras nuevas|Apprendre de nouveaux mots|تعلّم كلمات جديدة|Запоминать новые слова
+Also learns which words you type after each other|También aprende qué palabras escribes una tras otra|Apprend aussi quels mots vous tapez à la suite|يتعلم أيضًا الكلمات التي تكتبها بعد بعضها|Также запоминает, какие слова вы вводите одно за другим
+Long-press for accents|Mantener para acentos|Appui long pour les accents|الضغط المطوّل للحروف المشكّلة|Долгое нажатие для акцентов
+Hold a key for accented letters and symbols|Mantén una tecla para letras con acento y símbolos|Maintenez une touche pour les lettres accentuées et les symboles|اضغط مطولًا على مفتاح للحروف المشكّلة والرموز|Удерживайте клавишу для букв с акцентами и символов
+Corrections|Correcciones|Corrections|التصحيحات|Исправления
+Auto-capitalization|Mayúscula automática|Majuscules automatiques|الأحرف الكبيرة تلقائيًا|Автозаглавные
+Capitalize words based on the current input context|Pone mayúsculas según el contexto de escritura|Met des majuscules selon le contexte de saisie|يكتب بحروف كبيرة بحسب سياق الكتابة|Делает буквы заглавными в зависимости от контекста
+Auto-space after punctuation|Espacio automático tras puntuación|Espace auto après la ponctuation|مسافة تلقائية بعد علامات الترقيم|Автопробел после знаков препинания
+Automatically insert a space after a punctuation|Inserta un espacio automáticamente tras un signo de puntuación|Insère automatiquement une espace après un signe de ponctuation|يضيف مسافة تلقائيًا بعد علامة الترقيم|Автоматически вставляет пробел после знака препинания
+Double-space period|Punto con doble espacio|Point par double espace|نقطة بالمسافة المزدوجة|Точка по двойному пробелу
+Tapping twice on spacebar inserts a period followed by a space|Pulsar dos veces la barra espaciadora inserta un punto y un espacio|Appuyer deux fois sur la barre d’espace insère un point suivi d’une espace|النقر مرتين على المسافة يضيف نقطة تليها مسافة|Двойное нажатие пробела ставит точку и пробел
+Reset learned words|Restablecer palabras aprendidas|Réinitialiser les mots appris|إعادة ضبط الكلمات المتعلَّمة|Сбросить запомненные слова
+%s learned|%s aprendidas|%s apprises|%s متعلَّمة|Запомнено: %s
+Learned words cleared|Palabras aprendidas borradas|Mots appris effacés|تم مسح الكلمات المتعلَّمة|Запомненные слова удалены
+Spelling|Ortografía|Orthographe|الإملاء|Правописание
+Choose Styles Keyboard as your spell checker and every app underlines misspelled words and offers fixes from the same word lists and your Dictionary. Nothing leaves your phone.|Elige Styles Keyboard como corrector ortográfico y todas las apps subrayarán las palabras mal escritas y ofrecerán correcciones con las mismas listas y tu diccionario. Nada sale de tu teléfono.|Choisissez Styles Keyboard comme correcteur orthographique : toutes les apps soulignent les mots erronés et proposent des corrections à partir des mêmes listes et de votre dictionnaire. Rien ne quitte votre téléphone.|اختر Styles Keyboard مدققًا إملائيًا لتضع كل التطبيقات خطًا تحت الكلمات الخاطئة وتقترح تصحيحات من القوائم نفسها وقاموسك. لا يغادر شيء هاتفك.|Выберите Styles Keyboard проверкой орфографии, и все приложения будут подчёркивать ошибки и предлагать исправления по тем же спискам и вашему словарю. Ничего не покидает телефон.
+Languages|Idiomas|Langues|اللغات|Языки
+Use keyboard subtypes|Usar subtipos del teclado|Utiliser les sous-types du clavier|استخدام أنواع لوحة المفاتيح|Использовать языки клавиатуры
+User dictionaries|Diccionarios de usuario|Dictionnaires utilisateur|قواميس المستخدم|Пользовательские словари
+%s words|%s palabras|%s mots|%s كلمة|Слов: %s
+Words the keyboard and the spell checker should accept|Palabras que el teclado y el corrector deben aceptar|Mots que le clavier et le correcteur doivent accepter|كلمات يجب أن تقبلها لوحة المفاتيح والمدقق الإملائي|Слова, которые клавиатура и проверка орфографии должны принимать
+Active · checking spelling in every app|Activo · revisa la ortografía en todas las apps|Actif · vérifie l’orthographe dans toutes les apps|مفعّل · يدقق الإملاء في كل التطبيقات|Включено · проверяет орфографию во всех приложениях
+Tap to choose it as your spell checker|Toca para elegirlo como corrector ortográfico|Touchez pour le choisir comme correcteur|اضغط لاختياره مدققًا إملائيًا|Нажмите, чтобы выбрать проверкой орфографии
+Open Spell checker and choose Styles Keyboard|Abre Corrector ortográfico y elige Styles Keyboard|Ouvrez Correcteur orthographique et choisissez Styles Keyboard|افتح المدقق الإملائي واختر Styles Keyboard|Откройте «Проверка орфографии» и выберите Styles Keyboard
+Enable Slide to Type|Activar escritura deslizando|Activer la saisie par glissement|تفعيل الكتابة بالسحب|Включить ввод свайпом
+Type by sliding your finger across the keyboard|Escribe deslizando el dedo por el teclado|Écrivez en faisant glisser votre doigt sur le clavier|اكتب بتمرير إصبعك على لوحة المفاتيح|Печатайте, проводя пальцем по клавиатуре
+Enable Swipe Trail|Activar estela del deslizamiento|Activer la traînée du glissement|تفعيل أثر السحب|Включить след свайпа
+Display a visual trail when swiping across the keyboard|Muestra una estela al deslizar por el teclado|Affiche une traînée en glissant sur le clavier|يعرض أثرًا مرئيًا عند السحب على لوحة المفاتيح|Показывает след при проведении по клавиатуре
+Swipe Trail Duration|Duración de la estela|Durée de la traînée|مدة أثر السحب|Длительность следа
+Set the duration for the swipe trail to fade out|Define cuánto tarda en desvanecerse la estela|Définit la durée avant que la traînée ne disparaisse|حدد مدة تلاشي أثر السحب|Время, за которое след исчезает
+Enable Word Preview|Activar vista previa de palabra|Activer l’aperçu du mot|تفعيل معاينة الكلمة|Включить предпросмотр слова
+Display a preview of the word being typed|Muestra una vista previa de la palabra que se escribe|Affiche un aperçu du mot en cours de saisie|يعرض معاينة للكلمة التي تُكتب|Показывает предпросмотр вводимого слова
+Word Preview Refresh Rate|Frecuencia de la vista previa|Fréquence de l’aperçu du mot|معدل تحديث معاينة الكلمة|Частота обновления предпросмотра
+Adjust the refresh rate for the word preview (lower is faster)|Ajusta la frecuencia de actualización de la vista previa (menos es más rápido)|Réglez la fréquence de l’aperçu (plus bas = plus rapide)|اضبط معدل تحديث المعاينة (الأقل أسرع)|Частота обновления предпросмотра (меньше — быстрее)
+Quick Delete Word|Borrado rápido de palabra|Suppression rapide du mot|حذف الكلمة السريع|Быстрое удаление слова
+Delete the entire word with a quick backspace press|Borra la palabra entera con una pulsación rápida de borrar|Supprime tout le mot d’un appui rapide sur effacer|يحذف الكلمة كاملة بضغطة سريعة على الحذف|Удаляет всё слово быстрым нажатием «стереть»
+Slide your finger from letter to letter without lifting. Tap a suggestion to swap the word. Quick Delete removes a whole slid word with one backspace.|Desliza el dedo de letra en letra sin levantarlo. Toca una sugerencia para cambiar la palabra. El borrado rápido elimina una palabra deslizada con un solo borrado.|Glissez d’une lettre à l’autre sans lever le doigt. Touchez une suggestion pour changer le mot. La suppression rapide efface un mot glissé en un seul appui.|مرّر إصبعك من حرف إلى آخر دون رفعه. اضغط اقتراحًا لتبديل الكلمة. يحذف الحذف السريع الكلمة المسحوبة بضغطة واحدة.|Проводите пальцем от буквы к букве, не отрывая. Нажмите подсказку, чтобы заменить слово. Быстрое удаление стирает всё слово одним нажатием.
+Default (yellow)|Predeterminado (amarillo)|Par défaut (jaune)|الافتراضي (أصفر)|По умолчанию (жёлтый)
+Medium-light|Medio claro|Moyen clair|متوسط فاتح|Светло-средний
+Medium|Medio|Moyen|متوسط|Средний
+Medium-dark|Medio oscuro|Moyen foncé|متوسط داكن|Тёмно-средний
+Emoji Skin Tone|Tono de piel de emoji|Teinte de peau des émojis|لون بشرة الإيموجي|Тон кожи эмодзи
+Emoji Key|Tecla de emojis|Touche émoji|مفتاح الإيموجي|Клавиша эмодзи
+Touch and hold a hand or person in the emoji panel to pick a different skin tone for that emoji.|Mantén pulsada una mano o persona en el panel de emojis para elegir otro tono de piel.|Maintenez une main ou une personne dans le panneau émoji pour choisir une autre teinte.|اضغط مطولًا على يد أو شخص في لوحة الإيموجي لاختيار لون بشرة آخر.|Удерживайте руку или человека на панели эмодзи, чтобы выбрать другой тон кожи.
+Emoji History|Historial de emojis|Historique des émojis|سجل الإيموجي|История эмодзи
+Enable History|Activar historial|Activer l’historique|تفعيل السجل|Включить историю
+Show recently used emojis in the emoji keyboard|Muestra los emojis usados recientemente en el teclado de emojis|Affiche les émojis récents dans le clavier émoji|يعرض الإيموجي المستخدمة مؤخرًا في لوحة الإيموجي|Показывает недавние эмодзи на клавиатуре эмодзи
+Maximum History Size|Tamaño máximo del historial|Taille maximale de l’historique|الحد الأقصى لحجم السجل|Максимальный размер истории
+Set the maximum number of recently used emojis|Define el número máximo de emojis recientes|Définit le nombre maximal d’émojis récents|حدد الحد الأقصى لعدد الإيموجي الأخيرة|Максимальное число недавних эмодзи
+Maximum Pinned Emojis|Máximo de emojis fijados|Maximum d’émojis épinglés|الحد الأقصى للإيموجي المثبّتة|Максимум закреплённых эмодзи
+Set the maximum number of pinned emojis|Define el número máximo de emojis fijados|Définit le nombre maximal d’émojis épinglés|حدد الحد الأقصى لعدد الإيموجي المثبّتة|Максимальное число закреплённых эмодзи
+Pinned emoji sorting|Orden de emojis fijados|Tri des émojis épinglés|ترتيب الإيموجي المثبّتة|Порядок закреплённых эмодзи
+Manual, new items first|Manual, nuevos primero|Manuel, nouveaux en premier|يدوي، الجديد أولًا|Вручную, новые сначала
+Manual, new items last|Manual, nuevos al final|Manuel, nouveaux en dernier|يدوي، الجديد أخيرًا|Вручную, новые в конце
+Recent emoji sorting|Orden de emojis recientes|Tri des émojis récents|ترتيب الإيموجي الأخيرة|Порядок недавних эмодзи
+Automatic, newest first|Automático, más recientes primero|Automatique, plus récents d’abord|تلقائي، الأحدث أولًا|Автоматически, новые сначала
+Automatic, most used first|Automático, más usados primero|Automatique, plus utilisés d’abord|تلقائي، الأكثر استخدامًا أولًا|Автоматически, частые сначала
+Clear History|Borrar historial|Effacer l’historique|مسح السجل|Очистить историю
+Remove all recently used emojis|Elimina todos los emojis recientes|Supprime tous les émojis récents|يزيل كل الإيموجي المستخدمة مؤخرًا|Удаляет все недавние эмодзи
+History cleared|Historial borrado|Historique effacé|تم مسح السجل|История очищена
+Clear Pinned|Borrar fijados|Effacer les épinglés|مسح المثبّتة|Очистить закреплённые
+Remove all pinned emojis|Elimina todos los emojis fijados|Supprime tous les émojis épinglés|يزيل كل الإيموجي المثبّتة|Удаляет все закреплённые эмодзи
+Pinned emojis cleared|Emojis fijados borrados|Émojis épinglés effacés|تم مسح الإيموجي المثبّتة|Закреплённые эмодзи удалены
+Touch and hold any emoji in the panel and choose Pin to keep it at the top of the recent list.|Mantén pulsado cualquier emoji del panel y elige Fijar para mantenerlo al principio de la lista reciente.|Maintenez un émoji du panneau et choisissez Épingler pour le garder en haut de la liste récente.|اضغط مطولًا على أي إيموجي في اللوحة واختر تثبيت ليبقى في أعلى قائمة الأخيرة.|Удерживайте любое эмодзи на панели и выберите «Закрепить», чтобы оно оставалось вверху списка.
+Emoji suggestions|Sugerencias de emojis|Suggestions d’émojis|اقتراحات الإيموجي|Подсказки эмодзи
+Enable Emoji Dynamic Search|Activar búsqueda dinámica de emojis|Activer la recherche dynamique d’émojis|تفعيل البحث الديناميكي عن الإيموجي|Включить динамический поиск эмодзи
+Show emoji suggestions as you type at the bottom of the keyboard|Muestra sugerencias de emojis mientras escribes en la parte inferior del teclado|Affiche des suggestions d’émojis pendant la saisie en bas du clavier|يعرض اقتراحات الإيموجي أثناء الكتابة أسفل لوحة المفاتيح|Показывает подсказки эмодзи при вводе внизу клавиатуры
+Trigger type|Tipo de activación|Type de déclenchement|نوع التفعيل|Способ вызова
+Leading colon|Dos puntos al inicio|Deux-points initiaux|نقطتان في البداية|Двоеточие в начале
+Any word|Cualquier palabra|N’importe quel mot|أي كلمة|Любое слово
+Update Frequently Used Emojis|Actualizar emojis frecuentes|Mettre à jour les émojis fréquents|تحديث الإيموجي الأكثر استخدامًا|Обновлять частые эмодзи
+Add emoji to the frequently used emojis when selected from suggestions|Añade el emoji a los frecuentes al elegirlo de las sugerencias|Ajoute l’émoji aux fréquents lorsqu’il est choisi dans les suggestions|يضيف الإيموجي إلى الأكثر استخدامًا عند اختياره من الاقتراحات|Добавляет эмодзи в частые при выборе из подсказок
+Show emoji name|Mostrar nombre del emoji|Afficher le nom de l’émoji|عرض اسم الإيموجي|Показывать название эмодзи
+Emoji suggestions display their name alongside the emoji|Las sugerencias muestran su nombre junto al emoji|Les suggestions affichent leur nom à côté de l’émoji|تعرض الاقتراحات اسم الإيموجي بجانبه|Подсказки показывают название рядом с эмодзи
+Minimum Query Length|Longitud mínima de búsqueda|Longueur minimale de recherche|الحد الأدنى لطول البحث|Минимальная длина запроса
+Set the minimum number of characters needed to suggest emojis|Define el mínimo de caracteres para sugerir emojis|Définit le nombre minimal de caractères pour suggérer des émojis|حدد الحد الأدنى من الأحرف لاقتراح الإيموجي|Минимум символов для подсказки эмодзи
+Maximum Suggestions Count|Máximo de sugerencias|Nombre maximal de suggestions|الحد الأقصى للاقتراحات|Максимум подсказок
+Set the maximum number of suggested emojis|Define el número máximo de emojis sugeridos|Définit le nombre maximal d’émojis suggérés|حدد الحد الأقصى لعدد الإيموجي المقترحة|Максимальное число предлагаемых эмодзи
+With a leading colon, type :smile and the suggestion bar shows matching emoji. “Any word” suggests emoji for the word you are typing.|Con dos puntos al inicio, escribe :smile y la barra mostrará emojis coincidentes. «Cualquier palabra» sugiere emojis para la palabra que escribes.|Avec les deux-points, tapez :smile et la barre affiche les émojis correspondants. « N’importe quel mot » suggère des émojis pour le mot saisi.|مع النقطتين في البداية، اكتب :smile فيعرض الشريط الإيموجي المطابقة. «أي كلمة» تقترح إيموجي للكلمة التي تكتبها.|С двоеточием введите :smile, и панель покажет подходящие эмодзи. «Любое слово» предлагает эмодзи для вводимого слова.
+Other|Otros|Autres|أخرى|Другое
+Reset Skin Tones|Restablecer tonos de piel|Réinitialiser les teintes|إعادة ضبط ألوان البشرة|Сбросить тона кожи
+Back to the default tone|Vuelve al tono predeterminado|Revient à la teinte par défaut|العودة إلى اللون الافتراضي|Вернуть тон по умолчанию
+Skin tones reset|Tonos de piel restablecidos|Teintes réinitialisées|تمت إعادة ضبط ألوان البشرة|Тона кожи сброшены
+Delete Saved Stickers|Borrar stickers guardados|Supprimer les stickers enregistrés|حذف الملصقات المحفوظة|Удалить сохранённые стикеры
+Emoji mashups made in the Mix tab|Mezclas de emojis hechas en la pestaña Mix|Mélanges d’émojis créés dans l’onglet Mix|مزيج الإيموجي المصنوع في تبويب Mix|Смеси эмодзи из вкладки Mix
+Stickers deleted|Stickers borrados|Stickers supprimés|تم حذف الملصقات|Стикеры удалены
+Use internal clipboard|Usar portapapeles interno|Utiliser le presse-papiers interne|استخدام الحافظة الداخلية|Использовать внутренний буфер
+Use the internal clipboard instead of the system clipboard.|Usa el portapapeles interno en lugar del del sistema.|Utilise le presse-papiers interne au lieu de celui du système.|استخدم الحافظة الداخلية بدلًا من حافظة النظام.|Использовать внутренний буфер вместо системного.
+Sync from system clipboard|Sincronizar desde el portapapeles del sistema|Synchroniser depuis le presse-papiers du système|المزامنة من حافظة النظام|Синхронизация из системного буфера
+All events|Todos los eventos|Tous les événements|كل الأحداث|Все события
+When keyboard opens|Al abrir el teclado|À l’ouverture du clavier|عند فتح لوحة المفاتيح|При открытии клавиатуры
+No events|Ningún evento|Aucun événement|بلا أحداث|Никогда
+Sync to system clipboard|Sincronizar con el portapapeles del sistema|Synchroniser vers le presse-papiers du système|المزامنة إلى حافظة النظام|Синхронизация в системный буфер
+When pasting|Al pegar|Lors du collage|عند اللصق|При вставке
+Clipboard suggestions|Sugerencias del portapapeles|Suggestions du presse-papiers|اقتراحات الحافظة|Подсказки из буфера
+Clipboard content suggestions|Sugerir contenido del portapapeles|Suggestions du contenu du presse-papiers|اقتراح محتوى الحافظة|Подсказки содержимого буфера
+Suggest previously copied clipboard content|Sugiere contenido copiado anteriormente|Suggère le contenu copié précédemment|يقترح المحتوى المنسوخ سابقًا|Предлагает ранее скопированное
+Limit clipboard suggestions to|Limitar sugerencias del portapapeles a|Limiter les suggestions du presse-papiers à|حصر اقتراحات الحافظة في|Ограничить подсказки буфера
+Only items copied within this time are suggested|Solo se sugieren elementos copiados en este tiempo|Seuls les éléments copiés dans ce délai sont suggérés|تُقترح فقط العناصر المنسوخة خلال هذه المدة|Предлагаются только элементы, скопированные за это время
+Clipboard history|Historial del portapapeles|Historique du presse-papiers|سجل الحافظة|История буфера
+Enable clipboard history|Activar historial del portapapeles|Activer l’historique du presse-papiers|تفعيل سجل الحافظة|Включить историю буфера
+Retain clipboard items for quick access|Conserva elementos del portapapeles para acceso rápido|Conserve les éléments pour un accès rapide|يحتفظ بعناصر الحافظة للوصول السريع|Сохраняет элементы буфера для быстрого доступа
+Clipboard columns in portrait|Columnas en vertical|Colonnes en portrait|أعمدة الحافظة عموديًا|Столбцы в портретной ориентации
+Auto|Auto|Auto|تلقائي|Авто
+Clipboard columns in landscape|Columnas en horizontal|Colonnes en paysage|أعمدة الحافظة أفقيًا|Столбцы в альбомной ориентации
+Clean up old items|Limpiar elementos antiguos|Nettoyer les anciens éléments|تنظيف العناصر القديمة|Очищать старые элементы
+Clean up items older than|Limpiar elementos de más de|Nettoyer les éléments de plus de|تنظيف العناصر الأقدم من|Очищать элементы старше
+Auto clean sensitive items|Limpiar elementos sensibles automáticamente|Nettoyer auto les éléments sensibles|تنظيف العناصر الحساسة تلقائيًا|Автоочистка конфиденциальных элементов
+Things apps mark as sensitive, like copied passwords, are removed after the time below|Lo que las apps marcan como sensible, como contraseñas copiadas, se elimina tras el tiempo indicado|Ce que les apps marquent comme sensible, comme les mots de passe copiés, est supprimé après le délai ci-dessous|ما تعلّمه التطبيقات حساسًا، مثل كلمات المرور المنسوخة، يُحذف بعد المدة أدناه|Данные, помеченные приложениями как конфиденциальные (например, пароли), удаляются через указанное время
+Auto clean sensitive items after|Limpiar elementos sensibles tras|Nettoyer les éléments sensibles après|تنظيف العناصر الحساسة بعد|Очищать конфиденциальные через
+Limit clipboard history|Limitar historial del portapapeles|Limiter l’historique du presse-papiers|تحديد سجل الحافظة|Ограничить историю буфера
+Limit the number of items in your clipboard history.|Limita el número de elementos del historial del portapapeles.|Limite le nombre d’éléments de l’historique.|حدّد عدد العناصر في سجل الحافظة.|Ограничивает число элементов в истории буфера.
+Maximum clipboard history size|Tamaño máximo del historial del portapapeles|Taille maximale de l’historique|الحد الأقصى لحجم سجل الحافظة|Максимальный размер истории буфера
+Set the maximum number of items in your clipboard history.|Define el número máximo de elementos del historial.|Définit le nombre maximal d’éléments de l’historique.|حدد الحد الأقصى لعدد العناصر في سجل الحافظة.|Максимальное число элементов в истории буфера.
+Touch and hold the return key to open the clipboard. Pinned items are never cleaned up.|Mantén pulsada la tecla intro para abrir el portapapeles. Los elementos fijados nunca se limpian.|Maintenez la touche entrée pour ouvrir le presse-papiers. Les éléments épinglés ne sont jamais nettoyés.|اضغط مطولًا على مفتاح الإدخال لفتح الحافظة. العناصر المثبّتة لا تُنظَّف أبدًا.|Удерживайте клавишу ввода, чтобы открыть буфер. Закреплённые элементы не очищаются.
+Hide history on paste|Ocultar historial al pegar|Masquer l’historique après le collage|إخفاء السجل عند اللصق|Скрывать историю при вставке
+Hide history on next text field|Ocultar historial en el siguiente campo|Masquer l’historique au champ suivant|إخفاء السجل في الحقل التالي|Скрывать историю в следующем поле
+Clear primary clip affects history|Borrar el portapapeles afecta al historial|Vider le presse-papiers affecte l’historique|مسح الحافظة الرئيسية يؤثر في السجل|Очистка буфера влияет на историю
+Clearing the primary clip also removes it from the history, if not pinned|Al borrar el portapapeles también se quita del historial, si no está fijado|Vider le presse-papiers le retire aussi de l’historique, s’il n’est pas épinglé|مسح الحافظة الرئيسية يزيلها أيضًا من السجل إن لم تكن مثبّتة|Очистка буфера также удаляет элемент из истории, если он не закреплён
+Clear Clipboard History|Borrar historial del portapapeles|Effacer l’historique du presse-papiers|مسح سجل الحافظة|Очистить историю буфера
+%s saved|%s guardados|%s enregistrés|%s محفوظ|Сохранено: %s
+Clipboard history cleared|Historial del portapapeles borrado|Historique du presse-papiers effacé|تم مسح سجل الحافظة|История буфера очищена
+History stays on this phone.|El historial se queda en este teléfono.|L’historique reste sur ce téléphone.|يبقى السجل على هذا الهاتف.|История остаётся на этом телефоне.
+Respect system settings|Respetar ajustes del sistema|Respecter les réglages du système|احترام إعدادات النظام|Учитывать настройки системы
+Ignore system settings|Ignorar ajustes del sistema|Ignorer les réglages du système|تجاهل إعدادات النظام|Игнорировать настройки системы
+Sound Feedback|Sonido al escribir|Retour sonore|الاستجابة الصوتية|Звуковой отклик
+Enable Sound Feedback|Activar sonido al escribir|Activer le retour sonore|تفعيل الاستجابة الصوتية|Включить звуковой отклик
+Play sound feedback for input events|Reproduce sonido en los eventos de entrada|Joue un son lors des événements de saisie|تشغيل صوت عند أحداث الإدخال|Воспроизводить звук при вводе
+Activation mode|Modo de activación|Mode d’activation|وضع التفعيل|Режим включения
+Sound volume for input events|Volumen del sonido para eventos de entrada|Volume du son pour les événements de saisie|مستوى الصوت لأحداث الإدخال|Громкость звука при вводе
+Key Press Sound|Sonido al pulsar tecla|Son à l’appui d’une touche|صوت ضغط المفتاح|Звук нажатия клавиши
+Play sound when a key is pressed, e.g. typing keys|Suena al pulsar una tecla, p. ej. teclas de escritura|Joue un son à l’appui d’une touche, p. ex. les touches de saisie|يشغّل صوتًا عند ضغط مفتاح، مثل مفاتيح الكتابة|Звук при нажатии клавиши, например при наборе
+Key Long Press Sound|Sonido al mantener tecla|Son à l’appui long|صوت الضغط المطوّل|Звук долгого нажатия
+Play sound when a key is long pressed, e.g. popup keys|Suena al mantener una tecla, p. ej. teclas emergentes|Joue un son à l’appui long, p. ex. touches contextuelles|يشغّل صوتًا عند الضغط المطوّل، مثل المفاتيح المنبثقة|Звук при долгом нажатии, например на всплывающих клавишах
+Key Repeat Sound|Sonido de repetición de tecla|Son de répétition de touche|صوت تكرار المفتاح|Звук повтора клавиши
+Play sound when a key is repeated, e.g. delete key|Suena al repetirse una tecla, p. ej. borrar|Joue un son à la répétition d’une touche, p. ex. effacer|يشغّل صوتًا عند تكرار مفتاح، مثل الحذف|Звук при повторе клавиши, например «стереть»
+Moving Swipe Gesture Sound|Sonido del gesto de deslizar|Son du geste de glissement|صوت إيماءة السحب المتحرك|Звук жеста свайпа
+Play sound when a moving swipe gesture is performed|Suena al hacer un gesto de deslizar|Joue un son lors d’un geste de glissement|يشغّل صوتًا عند تنفيذ إيماءة سحب متحركة|Звук при выполнении жеста свайпа
+Sound on swipe gesture|Sonido al deslizar|Son au glissement|صوت إيماءة السحب|Звук при свайпе
+The clicks are iOS-style: one for letters, one for delete and a deeper one for space, return and shift.|Los clics son estilo iOS: uno para letras, otro para borrar y uno más grave para espacio, intro y mayúsculas.|Les clics sont de style iOS : un pour les lettres, un pour effacer et un plus grave pour espace, entrée et majuscule.|النقرات بأسلوب iOS: واحدة للحروف وأخرى للحذف وأخفض للمسافة والإدخال والتبديل.|Щелчки в стиле iOS: один для букв, один для удаления и более низкий для пробела, ввода и Shift.
+Haptic Feedback|Vibración|Retour haptique|الاستجابة الاهتزازية|Тактильный отклик
+Enable Haptic Feedback|Activar vibración|Activer le retour haptique|تفعيل الاستجابة الاهتزازية|Включить вибрацию
+Vibrate for input events|Vibra en los eventos de entrada|Vibre lors des événements de saisie|اهتزاز عند أحداث الإدخال|Вибрация при вводе
+Vibration Mode|Modo de vibración|Mode de vibration|وضع الاهتزاز|Режим вибрации
+Direct Vibration|Vibración directa|Vibration directe|اهتزاز مباشر|Прямая вибрация
+System haptics|Vibración del sistema|Haptique du système|اهتزاز النظام|Системная вибрация
+Vibration duration|Duración de la vibración|Durée de la vibration|مدة الاهتزاز|Длительность вибрации
+Vibration strength|Intensidad de la vibración|Intensité de la vibration|قوة الاهتزاز|Сила вибрации
+Key Press Vibration|Vibración al pulsar tecla|Vibration à l’appui|اهتزاز ضغط المفتاح|Вибрация при нажатии
+Vibrate when a key is pressed, e.g. typing keys|Vibra al pulsar una tecla, p. ej. teclas de escritura|Vibre à l’appui d’une touche, p. ex. touches de saisie|يهتز عند ضغط مفتاح، مثل مفاتيح الكتابة|Вибрация при нажатии клавиши, например при наборе
+Key Long Press Vibration|Vibración al mantener tecla|Vibration à l’appui long|اهتزاز الضغط المطوّل|Вибрация при долгом нажатии
+Vibrate when a key is long pressed, e.g. popup keys|Vibra al mantener una tecla, p. ej. teclas emergentes|Vibre à l’appui long, p. ex. touches contextuelles|يهتز عند الضغط المطوّل، مثل المفاتيح المنبثقة|Вибрация при долгом нажатии, например на всплывающих клавишах
+Key Repeat Vibration|Vibración de repetición|Vibration de répétition|اهتزاز تكرار المفتاح|Вибрация при повторе
+Vibrate when a key is repeated, e.g. delete key|Vibra al repetirse una tecla, p. ej. borrar|Vibre à la répétition d’une touche, p. ex. effacer|يهتز عند تكرار مفتاح، مثل الحذف|Вибрация при повторе клавиши, например «стереть»
+Moving Swipe Gesture Vibration|Vibración del gesto de deslizar|Vibration du geste de glissement|اهتزاز إيماءة السحب المتحرك|Вибрация жеста свайпа
+Vibrate when a moving swipe gesture is performed|Vibra al hacer un gesto de deslizar|Vibre lors d’un geste de glissement|يهتز عند تنفيذ إيماءة سحب متحركة|Вибрация при выполнении жеста свайпа
+Vibrate on swipe gesture|Vibrar al deslizar|Vibrer au glissement|اهتزاز عند السحب|Вибрация при свайпе
+Duration and strength apply to Direct Vibration.|La duración y la intensidad se aplican a la vibración directa.|La durée et l’intensité s’appliquent à la vibration directe.|المدة والقوة تنطبقان على الاهتزاز المباشر.|Длительность и сила относятся к прямой вибрации.
+Enable|Activar|Activer|تفعيل|Включить
+Use dictation to type text faster with your voice|Usa el dictado para escribir más rápido con tu voz|Utilisez la dictée pour écrire plus vite avec la voix|استخدم الإملاء الصوتي للكتابة بشكل أسرع بصوتك|Диктуйте текст голосом, чтобы печатать быстрее
+Keep Model In Memory|Mantener modelo en memoria|Garder le modèle en mémoire|إبقاء النموذج في الذاكرة|Держать модель в памяти
+Keep the recognition model in memory to reduce latency, but will use more memory. Use this if you use dictation frequently!|Mantiene el modelo de reconocimiento en memoria para reducir la latencia, pero usa más memoria. ¡Úsalo si dictas con frecuencia!|Garde le modèle de reconnaissance en mémoire pour réduire la latence, mais utilise plus de mémoire. Idéal si vous dictez souvent !|يُبقي نموذج التعرف في الذاكرة لتقليل التأخير لكنه يستهلك ذاكرة أكثر. استخدمه إن كنت تستخدم الإملاء كثيرًا!|Держит модель распознавания в памяти, снижая задержку, но расходуя больше памяти. Включите, если часто диктуете!
+Keep Screen Awake|Mantener pantalla encendida|Garder l’écran allumé|إبقاء الشاشة مضاءة|Не гасить экран
+Never|Nunca|Jamais|أبدًا|Никогда
+While dictating|Al dictar|Pendant la dictée|أثناء الإملاء|Во время диктовки
+When keyboard open|Con el teclado abierto|Clavier ouvert|عند فتح لوحة المفاتيح|Пока открыта клавиатура
+Use Offline Voice|Usar voz sin conexión|Utiliser la voix hors ligne|استخدام الصوت دون اتصال|Офлайн-распознавание
+Works with no internet once a voice is downloaded|Funciona sin internet una vez descargada una voz|Fonctionne sans internet une fois une voix téléchargée|يعمل دون إنترنت بعد تنزيل صوت|Работает без интернета после загрузки голоса
+Microphone Access|Acceso al micrófono|Accès au micro|الوصول إلى الميكروفون|Доступ к микрофону
+Allowed|Permitido|Autorisé|مسموح|Разрешён
+Tap to allow|Toca para permitir|Touchez pour autoriser|اضغط للسماح|Нажмите, чтобы разрешить
+Available Models|Modelos disponibles|Modèles disponibles|النماذج المتاحة|Доступные модели
+No models have been downloaded yet. Press the '+' button to add a new dictation model.|Aún no se ha descargado ningún modelo. Pulsa «+» para añadir uno nuevo.|Aucun modèle téléchargé. Appuyez sur « + » pour en ajouter un.|لم يتم تنزيل أي نموذج بعد. اضغط زر «+» لإضافة نموذج إملاء جديد.|Модели ещё не загружены. Нажмите «+», чтобы добавить модель диктовки.
+The offline model follows your typing language. Not all languages are supported by this feature and you will need an internet connection to download a model. Without a model, the phone's speech service listens in your language instead.|El modelo sin conexión sigue tu idioma de escritura. No todos los idiomas son compatibles y necesitarás internet para descargarlo. Sin modelo, el servicio de voz del teléfono escucha en tu idioma.|Le modèle hors ligne suit votre langue de saisie. Toutes les langues ne sont pas prises en charge et il faut internet pour le télécharger. Sans modèle, le service vocal du téléphone écoute dans votre langue.|يتبع النموذج دون اتصال لغة الكتابة. لا تدعم الميزة كل اللغات وتحتاج إلى إنترنت لتنزيله. بدون نموذج تستمع خدمة الكلام في الهاتف بلغتك.|Офлайн-модель соответствует языку ввода. Поддерживаются не все языки, а для загрузки нужен интернет. Без модели телефон использует свой речевой сервис на вашем языке.
+All models are already downloaded|Todos los modelos ya están descargados|Tous les modèles sont déjà téléchargés|تم تنزيل كل النماذج بالفعل|Все модели уже загружены
+Add a dictation model|Añadir un modelo de dictado|Ajouter un modèle de dictée|إضافة نموذج إملاء|Добавить модель диктовки
+Downloading…|Descargando…|Téléchargement…|جارٍ التنزيل…|Загрузка…
+%s voice is ready|La voz %s está lista|La voix %s est prête|صوت %s جاهز|Голос «%s» готов
+Download failed: %s|Error de descarga: %s|Échec du téléchargement : %s|فشل التنزيل: %s|Ошибка загрузки: %s
+Downloading %s%%|Descargando %s%%|Téléchargement %s%%|جارٍ التنزيل %s%%|Загрузка %s%%
+Ready · tap to remove|Listo · toca para quitar|Prêt · touchez pour supprimer|جاهز · اضغط للإزالة|Готово · нажмите, чтобы удалить
+%s MB · tap to download|%s MB · toca para descargar|%s Mo · touchez pour télécharger|%s ميغابايت · اضغط للتنزيل|%s МБ · нажмите, чтобы скачать
+%s voice|Voz %s|Voix %s|صوت %s|Голос «%s»
+Removed|Quitado|Supprimé|تمت الإزالة|Удалено
+Regular|Normal|Normal|عادي|Обычный
+Bold|Negrita|Gras|عريض|Жирный
+Add a word|Añadir una palabra|Ajouter un mot|أضف كلمة|Добавить слово
+Add|Añadir|Ajouter|إضافة|Добавить
+Added|Añadida|Ajouté|تمت الإضافة|Добавлено
+Use letters, numbers, ' or - only|Usa solo letras, números, ' o -|Lettres, chiffres, ' ou - uniquement|استخدم الحروف والأرقام و ' أو - فقط|Только буквы, цифры, ' или -
+Get started|Empezar|Commencer|ابدأ|Начало
+1. Enable Styles Keyboard|1. Activa Styles Keyboard|1. Activez Styles Keyboard|1. فعّل Styles Keyboard|1. Включите Styles Keyboard
+✓ Enabled|✓ Activado|✓ Activé|✓ مفعّل|✓ Включено
+Turn it on in keyboard settings|Actívalo en los ajustes de teclado|Activez-le dans les réglages du clavier|فعّله من إعدادات لوحة المفاتيح|Включите в настройках клавиатур
+2. Switch to Styles Keyboard|2. Cambia a Styles Keyboard|2. Passez à Styles Keyboard|2. بدّل إلى Styles Keyboard|2. Переключитесь на Styles Keyboard
+✓ Selected|✓ Seleccionado|✓ Sélectionné|✓ محدّد|✓ Выбрано
+Pick it from the keyboard list|Elígelo en la lista de teclados|Choisissez-le dans la liste des claviers|اختره من قائمة لوحات المفاتيح|Выберите в списке клавиатур
+Follow System|Seguir el sistema|Suivre le système|اتباع النظام|Как в системе
+Sunrise / Sunset|Amanecer / Atardecer|Lever / Coucher du soleil|الشروق / الغروب|Восход / закат
+On|Sí|Oui|يعمل|Вкл.
+Off|No|Non|متوقف|Выкл.
+Advanced|Avanzado|Avancé|متقدم|Дополнительно
+Advanced app options|Opciones avanzadas de la app|Options avancées de l’app|خيارات التطبيق المتقدمة|Расширенные параметры приложения
+Theme Mode|Modo del tema|Mode du thème|وضع السمة|Режим темы
+Sunrise Time|Hora del amanecer|Heure du lever|وقت الشروق|Время восхода
+Sunset Time|Hora del atardecer|Heure du coucher|وقت الغروب|Время заката
+Sunrise and Sunset times are used when Theme Mode is Sunrise / Sunset: light theme by day, dark theme at night.|Las horas se usan cuando el modo del tema es Amanecer / Atardecer: tema claro de día y oscuro de noche.|Ces heures servent quand le mode est Lever / Coucher : thème clair le jour, sombre la nuit.|تُستخدم أوقات الشروق والغروب عندما يكون الوضع الشروق / الغروب: سمة فاتحة نهارًا وداكنة ليلًا.|Время используется в режиме «Восход / закат»: светлая тема днём, тёмная ночью.
+Transparency|Transparencia|Transparence|الشفافية|Прозрачность
+Panel transparency|Transparencia del panel|Transparence du panneau|شفافية اللوحة|Прозрачность панели
+How much of the app shows through the keyboard. Only applies to translucent themes. Reopen the keyboard to see it.|Cuánto se ve de la app a través del teclado. Solo en temas translúcidos. Vuelve a abrir el teclado para verlo.|Quelle part de l’app transparaît à travers le clavier. Uniquement pour les thèmes translucides. Rouvrez le clavier pour le voir.|مقدار ما يظهر من التطبيق عبر لوحة المفاتيح. ينطبق على السمات الشفافة فقط. أعد فتح لوحة المفاتيح لرؤيته.|Насколько приложение просвечивает сквозь клавиатуру. Только для полупрозрачных тем. Откройте клавиатуру заново.
+No subtypes have been configured yet, the default subtype is ENGLISH (UK)/QWERTY. Press the “+” button below to add a new subtype.|Aún no hay subtipos configurados; el predeterminado es INGLÉS (UK)/QWERTY. Pulsa «+» abajo para añadir uno.|Aucun sous-type configuré ; par défaut ANGLAIS (UK)/QWERTY. Appuyez sur « + » ci-dessous pour en ajouter.|لم يتم إعداد أي نوع بعد، والافتراضي الإنجليزية (UK)/QWERTY. اضغط «+» أدناه لإضافة نوع جديد.|Языки пока не настроены, по умолчанию АНГЛИЙСКИЙ (UK)/QWERTY. Нажмите «+» ниже, чтобы добавить.
+Your subtypes. Touch and hold the space bar to switch between them.|Tus subtipos. Mantén pulsada la barra espaciadora para cambiar entre ellos.|Vos sous-types. Maintenez la barre d’espace pour passer de l’un à l’autre.|أنواعك. اضغط مطولًا على مفتاح المسافة للتبديل بينها.|Ваши языки. Удерживайте пробел, чтобы переключаться.
+Subtypes|Subtipos|Sous-types|الأنواع|Языки
+QWERTY · Default|QWERTY · Predeterminado|QWERTY · Par défaut|QWERTY · الافتراضي|QWERTY · По умолчанию
+＋  Add New Keyboard|＋  Añadir teclado|＋  Ajouter un clavier|＋  إضافة لوحة مفاتيح|＋  Добавить клавиатуру
+Done|Hecho|Terminé|تم|Готово
+Edit|Editar|Modifier|تعديل|Изменить
+Tap a subtype to remove it|Toca un subtipo para quitarlo|Touchez un sous-type pour le supprimer|اضغط نوعًا لإزالته|Нажмите язык, чтобы удалить
+English (UK) is always available. English (US) uses the same keys and dictionary.|El inglés (UK) siempre está disponible. El inglés (US) usa las mismas teclas y diccionario.|L’anglais (UK) est toujours disponible. L’anglais (US) utilise les mêmes touches et le même dictionnaire.|الإنجليزية (UK) متاحة دائمًا. الإنجليزية (US) تستخدم المفاتيح والقاموس نفسهما.|Английский (UK) доступен всегда. Английский (US) использует те же клавиши и словарь.
+Remove|Quitar|Supprimer|إزالة|Удалить
+All keyboards are already added|Todos los teclados ya están añadidos|Tous les claviers sont déjà ajoutés|تمت إضافة كل لوحات المفاتيح|Все клавиатуры уже добавлены
+Add New Keyboard|Añadir teclado|Ajouter un clavier|إضافة لوحة مفاتيح|Добавить клавиатуру
+Smart priority|Prioridad inteligente|Priorité intelligente|أولوية ذكية|Умный приоритет
+Hint first|Pista primero|Indice d’abord|التلميح أولًا|Сначала подсказка
+Accents first|Acentos primero|Accents d’abord|الحروف المشكّلة أولًا|Сначала акценты
+Size & Layout|Tamaño y diseño|Taille et disposition|الحجم والتخطيط|Размер и раскладка
+Keyboard height|Altura del teclado|Hauteur du clavier|ارتفاع لوحة المفاتيح|Высота клавиатуры
+Vertical key spacing|Espaciado vertical de teclas|Espacement vertical des touches|التباعد العمودي بين المفاتيح|Вертикальный интервал клавиш
+Horizontal key spacing|Espaciado horizontal de teclas|Espacement horizontal des touches|التباعد الأفقي بين المفاتيح|Горизонтальный интервал клавиш
+Landscape Mode|Modo horizontal|Mode paysage|الوضع الأفقي|Альбомный режим
+Show Dynamically|Mostrar dinámicamente|Afficher dynamiquement|عرض ديناميكي|Показывать динамически
+Same as portrait|Igual que en vertical|Comme en portrait|مثل العمودي|Как в портретном
+One-handed mode|Modo a una mano|Mode une main|وضع اليد الواحدة|Режим одной руки
+Also on the emoji key's long-press menu|También en el menú de la tecla de emojis|Aussi dans le menu de la touche émoji|ويظهر أيضًا في قائمة مفتاح الإيموجي|Также в меню долгого нажатия клавиши эмодзи
+Off|No|Non|متوقف|Выкл.
+Left-handed|Zurdo|Gaucher|لليد اليسرى|Для левой руки
+Right-handed|Diestro|Droitier|لليد اليمنى|Для правой руки
+Open the keyboard again to see changes.|Vuelve a abrir el teclado para ver los cambios.|Rouvrez le clavier pour voir les changements.|أعد فتح لوحة المفاتيح لرؤية التغييرات.|Откройте клавиатуру заново, чтобы увидеть изменения.
+Fonts|Fuentes|Polices|الخطوط|Шрифты
+Font size in portrait|Tamaño de fuente en vertical|Taille de police en portrait|حجم الخط عموديًا|Размер шрифта в портретной
+Font size in landscape|Tamaño de fuente en horizontal|Taille de police en paysage|حجم الخط أفقيًا|Размер шрифта в альбомной
+Glass & Effects|Cristal y efectos|Verre et effets|الزجاج والتأثيرات|Стекло и эффекты
+Enable Blur Effect|Activar efecto de desenfoque|Activer l’effet de flou|تفعيل تأثير التمويه|Включить размытие
+Blurs what is behind the keyboard (Android 12 and newer)|Desenfoca lo que hay detrás del teclado (Android 12 o superior)|Floute ce qui est derrière le clavier (Android 12 et plus)|يموّه ما خلف لوحة المفاتيح (أندرويد 12 فأحدث)|Размывает то, что за клавиатурой (Android 12 и новее)
+Blur Radius|Radio de desenfoque|Rayon de flou|نصف قطر التمويه|Радиус размытия
+Adaptive Bottom Corners|Esquinas inferiores adaptables|Coins inférieurs adaptatifs|زوايا سفلية متكيفة|Адаптивные нижние углы
+Match the keyboard's bottom corners to the phone screen|Ajusta las esquinas inferiores del teclado a la pantalla|Adapte les coins inférieurs du clavier à l’écran|يطابق الزوايا السفلية للوحة المفاتيح مع شاشة الهاتف|Подгоняет нижние углы клавиатуры под экран
+Glass border|Borde de cristal|Bordure de verre|حافة زجاجية|Стеклянная кромка
+A thin white highlight along the top edge of the keyboard|Un fino brillo blanco en el borde superior del teclado|Un fin reflet blanc le long du bord supérieur du clavier|لمعة بيضاء رفيعة على الحافة العلوية للوحة المفاتيح|Тонкий белый блик вдоль верхнего края клавиатуры
+Keys & Hints|Teclas y pistas|Touches et indices|المفاتيح والتلميحات|Клавиши и подсказки
+Numeric Row|Fila numérica|Rangée de chiffres|صف الأرقام|Цифровой ряд
+Adds a row of numbers above the letters|Añade una fila de números sobre las letras|Ajoute une rangée de chiffres au-dessus des lettres|يضيف صفًا من الأرقام فوق الحروف|Добавляет ряд цифр над буквами
+Number hints|Pistas numéricas|Indices numériques|تلميحات الأرقام|Подсказки с цифрами
+Shows numbers on the top row of keys|Muestra números en la fila superior de teclas|Affiche des chiffres sur la rangée supérieure|يعرض الأرقام على الصف العلوي من المفاتيح|Показывает цифры на верхнем ряду клавиш
+Number hint priority|Prioridad de pistas numéricas|Priorité des indices numériques|أولوية تلميحات الأرقام|Приоритет цифровых подсказок
+Symbol Hints|Pistas de símbolos|Indices de symboles|تلميحات الرموز|Подсказки с символами
+Shows a symbol on each letter key|Muestra un símbolo en cada tecla de letra|Affiche un symbole sur chaque touche|يعرض رمزًا على كل مفتاح حرف|Показывает символ на каждой клавише
+Symbol hint priority|Prioridad de pistas de símbolos|Priorité des indices de symboles|أولوية تلميحات الرموز|Приоритет подсказок с символами
+Punctuations in the characters view|Puntuación en la vista de caracteres|Ponctuation dans la vue des caractères|علامات الترقيم في عرض الحروف|Знаки препинания в буквенной раскладке
+Show . and , in the characters row|Muestra . y , en la fila de caracteres|Affiche . et , dans la rangée de caractères|يعرض . و , في صف الحروف|Показывает . и , в ряду букв
+Key behavior|Comportamiento de teclas|Comportement des touches|سلوك المفاتيح|Поведение клавиш
+Key press popups|Burbuja al pulsar tecla|Bulle à l’appui|فقاعة ضغط المفتاح|Всплывающая подсказка клавиши
+Shows a white bubble above the key you press|Muestra una burbuja blanca sobre la tecla que pulsas|Affiche une bulle blanche au-dessus de la touche pressée|يعرض فقاعة بيضاء فوق المفتاح الذي تضغطه|Показывает белый пузырь над нажатой клавишей
+Merge hint popups|Combinar pistas emergentes|Fusionner les indices contextuels|دمج التلميحات المنبثقة|Объединять подсказки
+Shows hints together with accents when you hold a key|Muestra las pistas junto con los acentos al mantener una tecla|Affiche les indices avec les accents lors d’un appui long|يعرض التلميحات مع الحروف المشكّلة عند الضغط المطوّل|Показывает подсказки вместе с акцентами при удержании
+Long press delay|Retardo de pulsación larga|Délai d’appui long|مهلة الضغط المطوّل|Задержка долгого нажатия
+Return to letters after space|Volver a letras tras espacio|Retour aux lettres après l’espace|العودة إلى الحروف بعد المسافة|Возврат к буквам после пробела
+Applies when you are in the 123 sections|Se aplica en las secciones 123|S’applique dans les sections 123|ينطبق في أقسام 123|Действует в разделах 123
+Caps Lock activation|Activación de bloqueo de mayúsculas|Activation du verrouillage majuscules|تفعيل قفل الأحرف الكبيرة|Включение Caps Lock
+Double-tap Shift|Doble toque en Mayús|Double appui sur Maj|نقر مزدوج على Shift|Двойное нажатие Shift
+Long-press Shift|Mantener Mayús|Appui long sur Maj|ضغط مطوّل على Shift|Долгое нажатие Shift
+Both|Ambos|Les deux|كلاهما|Оба
+Utility key and indicators|Tecla de utilidad e indicadores|Touche utilitaire et indicateurs|مفتاح الأدوات والمؤشرات|Служебная клавиша и индикаторы
+Utility key|Tecla de utilidad|Touche utilitaire|مفتاح الأدوات|Служебная клавиша
+The bar under the keys. Turn off to remove it: the emoji key moves beside the space bar and the voice key moves up to the suggestion bar|La barra bajo las teclas. Desactívala para quitarla: la tecla de emojis pasa junto a la barra espaciadora y la de voz sube a la barra de sugerencias|La barre sous les touches. Désactivez-la pour la retirer : la touche émoji passe à côté de la barre d’espace et la touche vocale monte dans la barre de suggestions|الشريط أسفل المفاتيح. أوقفه لإزالته: ينتقل مفتاح الإيموجي بجانب المسافة ويصعد مفتاح الصوت إلى شريط الاقتراحات|Панель под клавишами. Выключите её: клавиша эмодзи окажется рядом с пробелом, а микрофон — на панели подсказок
+Emoji key|Tecla de emojis|Touche émoji|مفتاح الإيموجي|Клавиша эмодзи
+Voice key|Tecla de voz|Touche vocale|مفتاح الصوت|Клавиша голоса
+The microphone key|La tecla del micrófono|La touche du micro|مفتاح الميكروفون|Клавиша микрофона
+Utility key in keys row|Tecla de utilidad en la fila de teclas|Touche utilitaire dans la rangée|مفتاح الأدوات في صف المفاتيح|Служебная клавиша в ряду клавиш
+Puts the emoji key in the bottom row of keys|Pone la tecla de emojis en la fila inferior|Place la touche émoji dans la rangée du bas|يضع مفتاح الإيموجي في الصف السفلي|Ставит клавишу эмодзи в нижний ряд
+Utility key action|Acción de la tecla de utilidad|Action de la touche utilitaire|إجراء مفتاح الأدوات|Действие служебной клавиши
+Dynamically switch language or emojis|Cambiar idioma o emojis dinámicamente|Basculer dynamiquement langue ou émojis|تبديل اللغة أو الإيموجي ديناميكيًا|Динамически переключать язык или эмодзи
+Always emojis|Siempre emojis|Toujours émojis|إيموجي دائمًا|Всегда эмодзи
+Always switch language (globe)|Siempre cambiar idioma (globo)|Toujours changer de langue (globe)|تبديل اللغة دائمًا (الكرة الأرضية)|Всегда переключать язык (глобус)
+Space bar label|Etiqueta de la barra espaciadora|Étiquette de la barre d’espace|تسمية مفتاح المسافة|Надпись на пробеле
+Nothing|Nada|Rien|لا شيء|Ничего
+Keyboard name (EN)|Nombre del teclado (EN)|Nom du clavier (EN)|اسم لوحة المفاتيح (EN)|Название клавиатуры (EN)
+Incognito indicator|Indicador de incógnito|Indicateur de navigation privée|مؤشر التصفح الخفي|Индикатор инкогнито
+Display behind keyboard|Mostrar detrás del teclado|Afficher derrière le clavier|عرض خلف لوحة المفاتيح|Показывать за клавиатурой
+Display in suggestion bar|Mostrar en la barra de sugerencias|Afficher dans la barre de suggestions|عرض في شريط الاقتراحات|Показывать на панели подсказок
+Don't display|No mostrar|Ne pas afficher|عدم العرض|Не показывать
+Try out the keyboard|Prueba el teclado|Essayer le clavier|جرّب لوحة المفاتيح|Попробовать клавиатуру
+Text|Texto|Texte|نص|Текст
+Number|Número|Nombre|رقم|Число
+Phone|Teléfono|Téléphone|هاتف|Телефон
+Password|Contraseña|Mot de passe|كلمة مرور|Пароль
+Email|Correo|E-mail|بريد إلكتروني|E-mail
+Decimal|Decimal|Décimal|عشري|Десятичное
+Type something…|Escribe algo…|Écrivez quelque chose…|اكتب شيئًا…|Введите что-нибудь…
+Test %s field|Probar campo %s|Tester le champ %s|اختبار حقل %s|Проверка поля «%s»
+Styles Keyboard %s|Styles Keyboard %s|Styles Keyboard %s|Styles Keyboard %s|Styles Keyboard %s
+Arabic|Árabe|Arabe|العربية|Арабский
+Persian|Persa|Persan|الفارسية|Персидский
+Space Bar Cursor|Cursor con la barra espaciadora|Curseur sur la barre d’espace|مؤشر شريط المسافة|Курсор на пробеле
+Slide your finger along the space bar to move the cursor|Desliza el dedo por la barra espaciadora para mover el cursor|Faites glisser le doigt sur la barre d’espace pour déplacer le curseur|مرّر إصبعك على شريط المسافة لتحريك المؤشر|Проведите пальцем по пробелу, чтобы переместить курсор
+About developer|Acerca del desarrollador|À propos du développeur|حول المطوّر|О разработчике
+Join our Support channel|Únete a nuestro canal de soporte|Rejoignez notre canal d’assistance|انضم إلى قناة الدعم|Присоединяйтесь к каналу поддержки
+Join the Styles Keyboard support channel|Únete al canal de soporte de Styles Keyboard|Rejoignez le canal d’assistance de Styles Keyboard|انضم إلى قناة دعم Styles Keyboard|Присоединяйтесь к каналу поддержки Styles Keyboard
+No app found to open the link|No hay ninguna app para abrir el enlace|Aucune application pour ouvrir le lien|لا يوجد تطبيق لفتح الرابط|Нет приложения для открытия ссылки
+Typing|Escritura|Saisie|الكتابة|Набор текста
+Personalise|Personalizar|Personnaliser|التخصيص|Персонализация
+Input|Entrada|Entrée|الإدخال|Ввод
+Active|Activo|Actif|نشط|Активна
+Not active|No activo|Inactif|غير نشط|Не активна
+Auto-correct Words|Palabras de autocorrección|Mots à corriger automatiquement|كلمات التصحيح التلقائي|Слова для автозамены
+Always replace what you type, like re → are|Reemplaza siempre lo que escribes, como re → are|Remplace toujours ce que vous tapez, par ex. re → are|استبدل دائمًا ما تكتبه، مثل re → are|Всегда заменять набранное, например re → are
+What you type in the first box is always replaced by the second one when you finish the word, for example re becomes are. It works even when the top bar is off.|Lo que escribes en el primer cuadro siempre se reemplaza por el segundo al terminar la palabra, por ejemplo re se convierte en are. Funciona incluso con la barra superior desactivada.|Ce que vous tapez dans la première case est toujours remplacé par la seconde à la fin du mot, par exemple re devient are. Cela fonctionne même si la barre du haut est désactivée.|ما تكتبه في الحقل الأول يُستبدل دائمًا بما في الحقل الثاني عند إنهاء الكلمة، مثلًا تصبح re → are. يعمل حتى عند إيقاف الشريط العلوي.|Слово из первого поля всегда заменяется словом из второго, когда вы заканчиваете ввод, например re становится are. Работает даже при выключенной верхней панели.
+When I type|Cuando escribo|Quand je tape|عندما أكتب|Когда я пишу
+Replace with|Reemplazar con|Remplacer par|استبدل بـ|Заменять на
+No auto-correct words yet|Aún no hay palabras de autocorrección|Aucun mot à corriger pour l'instant|لا توجد كلمات تصحيح تلقائي بعد|Слов для автозамены пока нет
+Add a short word and what it should always become.|Añade una palabra corta y en qué debe convertirse siempre.|Ajoutez un mot court et ce qu'il doit toujours devenir.|أضف كلمة قصيرة وما يجب أن تصبح عليه دائمًا.|Добавьте короткое слово и то, во что оно всегда должно превращаться.
+Your auto-correct words|Tus palabras de autocorrección|Vos mots à corriger|كلمات التصحيح التلقائي الخاصة بك|Ваши слова для автозамены
+The typed word can only have letters and '|La palabra escrita solo puede tener letras y '|Le mot saisi ne peut contenir que des lettres et '|يمكن أن تحتوي الكلمة المكتوبة على أحرف و ' فقط|В слове могут быть только буквы и '
+Type the word to replace and what it becomes|Escribe la palabra a reemplazar y en qué se convierte|Saisissez le mot à remplacer et ce qu'il devient|اكتب الكلمة المراد استبدالها وما تصبح عليه|Введите слово для замены и то, во что оно превращается
+Shortcuts|Atajos|Raccourcis|الاختصارات|Ярлыки
+Add shortcut|Añadir atajo|Ajouter un raccourci|إضافة اختصار|Добавить ярлык
+Saved shortcuts|Atajos guardados|Raccourcis enregistrés|الاختصارات المحفوظة|Сохранённые ярлыки
+Create and manage text shortcuts|Crea y administra atajos de texto|Créez et gérez les raccourcis texte|أنشئ اختصارات النص وأدرها|Создавайте текстовые ярлыки и управляйте ими
+Create a reusable text shortcut.|Crea un atajo de texto reutilizable.|Créez un raccourci texte réutilisable.|أنشئ اختصارًا نصيًا قابلاً لإعادة الاستخدام.|Создайте повторно используемый текстовый ярлык.
+Manage saved text shortcuts.|Administra los atajos de texto guardados.|Gérez les raccourcis texte enregistrés.|أدر اختصارات النص المحفوظة.|Управляйте сохранёнными текстовыми ярлыками.
+Text to insert|Texto para insertar|Texte à insérer|النص الذي سيظهر|Текст для вставки
+Type the text to insert|Escribe el texto que se insertará|Saisissez le texte à insérer|اكتب النص الذي تريد ظهوره|Введите текст для вставки
+Shortcut|Atajo|Raccourci|الاختصار|Ярлык
+Type a shortcut|Escribe un atajo|Saisissez un raccourci|اكتب الاختصار|Введите сокращение
+Optional|Opcional|Facultatif|اختياري|Необязательно
+Save|Guardar|Enregistrer|حفظ|Сохранить
+Cancel|Cancelar|Annuler|إلغاء|Отмена
+No saved shortcuts yet|Aún no hay atajos guardados|Aucun raccourci enregistré|لا توجد اختصارات محفوظة بعد|Пока нет сохранённых ярлыков
+Your saved shortcuts will appear here.|Tus atajos guardados aparecerán aquí.|Vos raccourcis enregistrés apparaîtront ici.|ستظهر اختصاراتك المحفوظة هنا.|Здесь появятся ваши сохранённые ярлыки.
+Enter the text and shortcut|Introduce el texto y el atajo|Saisissez le texte et le raccourci|أدخل النص والاختصار|Введите текст и сокращение
+Shortcut cannot contain spaces|El atajo no puede contener espacios|Le raccourci ne peut pas contenir d’espaces|لا يمكن أن يحتوي الاختصار على مسافات|Сокращение не может содержать пробелы
+Shortcut saved|Atajo guardado|Raccourci enregistré|تم حفظ الاختصار|Ярлык сохранён
+Shortcut deleted|Atajo eliminado|Raccourci supprimé|تم حذف الاختصار|Ярлык удалён
+Hide system buttons|Ocultar botones del sistema|Masquer les boutons système|إخفاء أزرار النظام|Скрыть системные кнопки
+Removes the system hide-keyboard and switch-keyboard buttons below the keyboard. Use the Back gesture to hide it.|Quita los botones del sistema para ocultar el teclado y cambiar de teclado que aparecen debajo del teclado. Usa el gesto Atrás para ocultarlo.|Masque les boutons système permettant de masquer le clavier et de changer de clavier, affichés sous le clavier. Utilisez le geste Retour pour le masquer.|يخفي زري النظام لإخفاء لوحة المفاتيح وتبديلها أسفل الكيبورد. استخدم إيماءة الرجوع لإخفائها.|Скрывает системные кнопки скрытия и переключения клавиатуры под клавиатурой. Используйте жест «Назад», чтобы скрыть её.
+Keyboard works successfully!|¡El teclado funciona correctamente!|Le clavier fonctionne correctement !|لوحة المفاتيح تعمل بنجاح!|Клавиатура работает успешно!
+Keyboard is not working|El teclado no funciona|Le clavier ne fonctionne pas|لوحة المفاتيح لا تعمل|Клавиатура не работает
